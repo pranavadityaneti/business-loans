@@ -1,0 +1,62 @@
+{
+  "data": {
+    "htmlUrl": "https://myscore.cibil.com/CreditView/webtokenasset.page?...",
+    "cibilData": {
+      "GetCustomerAssetsResponse": {
+        "ResponseKey": "df4bf45e9714f992:1d315998:1a16910f065:6ab4",
+        "ResponseStatus": "Success",
+        "GetCustomerAssetsSuccess": {
+          "Asset": {
+            "Status": "Active",
+            "CreationDate": "2026-10-23T20:08:33.509+05:30",
+            "ExpirationDate": "2028-10-22T20:08:33.509+05:30",
+            "TrueLinkCreditReport": {
+              "Borrower": {
+                "Birth": {
+                  "BirthDate": { "day": "15", "year": "1990", "month": "4" }
+                },
+                "Gender": "Male",
+                "Employer": {
+                  "OccupationCode": { "description": "Self Employed" }
+                },
+                "CreditScore": {
+                  "riskScore": "731",
+                  "scoreName": "CIBILTransUnionScore3",
+                  "CreditScoreFactor": [
+                    "... reasons the score is what it is ..."
+                  ]
+                },
+                "BorrowerName": { "Name": { "Forename": "JOHN DOE" } },
+                "EmailAddress": ["... emails on file ..."],
+                "BorrowerAddress": ["... addresses on file ..."],
+                "BorrowerTelephone": ["... numbers on file ..."],
+                "IdentifierPartition": {
+                  "Identifier": ["... PAN, CKYC, bureau id ..."]
+                }
+              },
+              "ReferenceKey": "11874598566",
+              "FraudIndicator": false,
+              "currentversion": "5.0",
+              "InquiryPartition": ["... one entry per past enquiry ..."],
+              "DeceasedIndicator": false,
+              "SafetyCheckPassed": true,
+              "TradeLinePartition": ["... one entry per credit account ..."]
+            }
+          },
+          "CreditSummaryData": { "...": "same five values as `summary`" }
+        }
+      }
+    }
+  },
+  "score": 731,
+  "status": "success",
+  "summary": {
+    "Inquires": "17",
+    "CreditMix": "0",
+    "OnTimePaymentHistory": "100",
+    "CreditCardUtilization": "0",
+    "OldestCreditAccountPeriod": "9"
+  },
+  "timestamp": "2026-10-23T14:38:33.400Z",
+  "transaction_id": "TXN-a1b2c3d4-e5f6-7890-abcd-1234567890ef"
+}

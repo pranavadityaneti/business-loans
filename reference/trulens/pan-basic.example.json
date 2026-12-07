@@ -1,0 +1,11 @@
+{
+  "data": {
+    "category": "Person",
+    "client_id": "DUMMY-CLIENT-ID-00000000001234567890",
+    "full_name": "DUMMY TEST USER",
+    "pan_number": "BBAPD5055K"
+  },
+  "status": "success",
+  "timestamp": "2026-06-10T16:46:26.790Z",
+  "transaction_id": "TXN-DUMMY-0000-0000-0000-000000000011"
+}

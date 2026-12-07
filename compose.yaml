@@ -1,0 +1,32 @@
+# Local Docker demonstration only. The app port is not exposed to the public internet.
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:4100:4100"
+    environment:
+      APP_MODE: demo
+      APP_ORIGIN: http://localhost:4100
+      DATABASE_URL: postgresql://loans:local_demo_password@database:5432/loans
+      DATABASE_TLS: "false"
+    volumes:
+      - documents:/app/data
+    depends_on:
+      database:
+        condition: service_healthy
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: loans
+      POSTGRES_PASSWORD: local_demo_password
+      POSTGRES_DB: loans
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U loans -d loans"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  postgres:
+  documents:
